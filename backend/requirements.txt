@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+httpx[async]
+beautifulsoup4
+lxml
+pydantic
+loguru
